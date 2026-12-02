@@ -8,7 +8,7 @@ El proyecto se desarrollará mediante Spec-Driven Development (SDD), con supervi
 
 ## 2. Estado actual
 
-El proyecto está en implementación y validación. Los hitos M0–M5 están aprobados. El estado detallado, las decisiones y las pendientes están en MEMORY.md y en docs/.
+El proyecto está en implementación y validación. Los hitos M0–M5 están aprobados; M6 (acceso con Google) está cerrado; M7 (hardware ESP32 e ingesta) está en producción, con R-15 y R-16 aprobadas, pendiente de cierre formal por el responsable. El estado detallado, las decisiones y las pendientes están en MEMORY.md y en docs/.
 
 ## 3. Stack y estructura
 
